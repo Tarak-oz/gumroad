@@ -513,10 +513,6 @@ const PRODUCT_TYPES = {
     description: "Start a membership business around your fans.",
     title: "Membership",
   },
-  newsletter: {
-    description: "Deliver recurring content through email.",
-    title: "Newsletter",
-  },
   physical: {
     description: "Sell anything that requires shipping something.",
     title: "Physical good",
